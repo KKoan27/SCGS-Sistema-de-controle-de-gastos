@@ -1,0 +1,166 @@
+/* Container Geral */
+.transacoes-container {
+    padding: 20px;
+    padding-bottom: 60px;
+    width: 100%;
+    box-sizing: border-box;
+    /* Animação suave ao abrir a tela */
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* Formulário */
+.transacoes-form {
+    background-color: #fff;
+    /* Fundo branco fica mais clean que cinza */
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+
+    /* TRANSIÇÃO: Se algo mudar no form, será suave */
+    transition: all 0.3s ease;
+}
+
+.transacoes-form:hover {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    /* Efeito ao passar o mouse */
+}
+
+/* Grid do Formulário */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Duas colunas */
+    gap: 15px;
+}
+
+/* Inputs e Selects */
+.input-padrao {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+    /* Transição suave na borda */
+}
+
+.input-padrao:focus {
+    border-color: #007bff;
+    /* Azul ao clicar */
+    outline: none;
+}
+
+/* Botão Salvar */
+.btn-salvar-transacao {
+    margin-top: 15px;
+    background-color: #28a745;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1rem;
+    font-weight: bold;
+
+    /* Transição de cor */
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.btn-salvar-transacao:hover {
+    background-color: #218838;
+}
+
+.btn-salvar-transacao:active {
+    transform: scale(0.98);
+    /* Efeito de clique */
+}
+
+
+/* --- TABELA DE TRANSAÇÕES --- */
+
+.transacoes-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    /* Remove espaços entre bordas */
+    background: white;
+    border-radius: 8px;
+    /* Arredonda os cantos externos */
+    overflow: hidden;
+    /* Garante que o cabeçalho respeite o arredondamento */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    /* Sombra leve */
+    margin-top: 20px;
+}
+
+.transacoes-tabela thead {
+    background-color: #343a40;
+    /* Cabeçalho escuro elegante */
+    color: white;
+}
+
+.transacoes-tabela th,
+.transacoes-tabela td {
+    padding: 15px;
+    /* Mais espaço para respirar */
+    text-align: left;
+    border-bottom: 1px solid #e9ecef;
+    /* Linha divisória sutil */
+}
+
+.transacoes-tabela th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+/* Efeito Zebrado (Opcional, se gostar de linhas alternadas) */
+/* .transacoes-tabela tr:nth-child(even) { background-color: #f8f9fa; } */
+
+/* Efeito Hover (Destaque ao passar o mouse) */
+.transacoes-tabela tbody tr:hover {
+    background-color: #f1f3f5;
+    transition: background-color 0.2s;
+}
+
+/* --- ESTILOS DE VALOR E TEXTO --- */
+.texto-receita {
+    color: #28a745;
+    /* Verde Sucesso */
+    font-weight: bold;
+}
+
+.texto-despesa {
+    color: #dc3545;
+    /* Vermelho Perigo */
+    font-weight: bold;
+}
+
+.texto-secundario {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* Badge (Etiqueta pequena) para o Tipo */
+.badge-tipo {
+    font-size: 0.75rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+    margin-left: 8px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.bg-receita {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.bg-despesa {
+    background-color: #f8d7da;
+    color: #721c24;
+}
